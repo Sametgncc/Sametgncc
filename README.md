@@ -1,5 +1,5 @@
 <h1 align="center">Hi, I'm Samet Genç 👋</h1>
-<h3 align="center">Java Backend Developer · React Native Mobile Developer · Computer Engineer</h3>
+<h3 align="center">Software Engineer</h3>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/samet-genc/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
